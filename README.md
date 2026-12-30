@@ -23,13 +23,13 @@
 
 ### 三種樣本大小比較
 
-![三種樣本大小比較](figures/clt_comparison.png)
+三種樣本大小比較 figures/clt_comparison.png
 
 ### 個別直方圖
 
 | 每組擲 1 次 | 每組擲 5 次 | 每組擲 30 次 |
 |---|---|---|
-| ![n=1](figures/histogram_n1.png) | ![n=5](figures/histogram_n5.png) | ![n=30](figures/histogram_n30.png) |
+| n=1 histogram_n1.png | n=5 histogram_n5.png | n=30 histogram_n30.png |
 
 ## 四、結果說明
 
@@ -75,20 +75,3 @@
 - `figures/`：個別直方圖及比較圖。
 - `code/clt_simulation.py`：產生模擬資料、數值摘要與圖表的完整程式。
 - `requirements.txt`：程式所需套件。
-
-### 在自己的電腦重新執行
-
-先安裝 Python，開啟終端機並切換到專案資料夾，再執行：
-
-```bash
-pip install -r requirements.txt
-python code/clt_simulation.py
-```
-
-程式會重新產生 `data/` 與 `figures/` 中的檔案。若要檢查個別資料，可用 Excel 或其他試算表軟體開啟 CSV。
-
-## 七、AI 協作紀錄
-
-本實驗使用 ChatGPT 協助規劃模擬條件、撰寫與執行 Python 程式、產生圖表，以及整理統計結果。完整對話紀錄請另附 ChatGPT 分享連結或匯出 PDF，並確認內容包含實際執行的程式碼與輸出。
-
-> 提醒：請在繳交前自行閱讀圖表與程式，並以自己的理解補充 AI 協作反思。不要把尚未確認或不是自己寫的內容標示為個人獨立完成。
