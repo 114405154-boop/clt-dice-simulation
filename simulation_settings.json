@@ -1,0 +1,22 @@
+{
+  "title": "用公平六面骰模擬中央極限定理",
+  "population": "公平六面骰，點數 1、2、3、4、5、6 各以 1/6 機率出現",
+  "sampling": "每次擲骰彼此獨立；每組內擲 n 次；每組計算一個樣本平均數",
+  "sample_sizes": [
+    1,
+    5,
+    30
+  ],
+  "repetitions_per_sample_size": 1000,
+  "random_seed": 20261230,
+  "random_generator": "NumPy default_rng",
+  "tool": "Python（NumPy、Matplotlib）",
+  "population_mean": 3.5,
+  "population_variance": 2.9166666666666665,
+  "population_standard_deviation": 1.707825127659933,
+  "theoretical_standard_error_of_sample_mean": {
+    "1": 1.707825127659933,
+    "5": 0.7637626158259733,
+    "30": 0.31180478223116176
+  }
+}
