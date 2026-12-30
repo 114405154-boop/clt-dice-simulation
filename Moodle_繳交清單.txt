@@ -1,9 +1,1 @@
-繳交檔案說明
-1. README.md：GitHub 公開成果頁面，含實驗說明、圖表、結果解釋與檔案導覽。
-2. simulation_settings.json：模擬設定。
-3. data/：原始擲骰結果、樣本平均數資料。
-4. figures/：三張個別直方圖及一張比較圖。
-5. code/clt_simulation.py：可重複執行的完整程式碼。
-6. requirements.txt：Python 套件需求。
-7. docs/ai_collaboration_reflection_template.md：請自行填寫的 AI 協作反思模板。
-8. ChatGPT 完整對話紀錄：需從 ChatGPT 分享對話或匯出功能另外取得；此檔案不會由本資料夾自動代替。
+
